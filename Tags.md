@@ -2,6 +2,7 @@
 
 The `Makefile` is the orchestrator here.
 
+<a name="default"></a>
 ## Default Tags
 
 Let's say we want to generate a Docker image for the `ykman` (YubiKey Manager) tool. If we
@@ -58,7 +59,7 @@ It's best explained with an example.
 To tag an image with a version number, date, commit hash, or some computationally derived
 string place a `tag` file in the directory where the `Dockerfile` resides, and put a shell
 command in the first line of the `tag` file. Picking up where we left off in [Default
-Tags](#default-tags), the directory tree should look like the following:
+Tags](#default), the directory tree should look like the following:
 
     $ tree ykman
     ykman
